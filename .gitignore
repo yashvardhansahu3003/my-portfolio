@@ -1,0 +1,24 @@
+# Dependencies (re-installed by npm ci on GitHub)
+node_modules/
+
+# Production build output (generated fresh by GitHub Actions)
+dist/
+dist-ssr/
+
+# Environment & secret files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.local
